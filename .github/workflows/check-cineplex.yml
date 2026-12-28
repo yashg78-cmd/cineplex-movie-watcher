@@ -11,7 +11,7 @@ on:
     #   8:01 PM, 2:01 AM, 8:01 AM, 2:01 PM on daylight time (Mar-Nov)
     # GitHub's scheduler is busiest around the top of the hour, so expect
     # these runs to start several minutes late (sometimes much later).
-    - cron: "1 0,6,12,18 * * *"
+    - cron: "3-59/10 * * * *"
 
   # Lets you start a run yourself from the Actions tab at any time.
   workflow_dispatch:
