@@ -44,7 +44,7 @@ import { randomUUID } from "node:crypto";
  * ("2027-01-13T00:00:00Z") and delete .alert-state.json - the date Cineplex
  * already offers then qualifies, and the whole sequence runs end to end.
  */
-const CUTOFF_ISO = "2027-12-31T00:00:00Z";
+const CUTOFF_ISO = "2027-12-30T00:00:00Z";
 
 /** How many failure notifications to trigger, in total, per detection. */
 const MAX_ALERTS = 3;
