@@ -44,10 +44,10 @@ import { randomUUID } from "node:crypto";
  * ("2027-01-13T00:00:00Z") and delete .alert-state.json - the date Cineplex
  * already offers then qualifies, and the whole sequence runs end to end.
  */
-const CUTOFF_ISO = "2027-01-14T00:00:00Z";
+const CUTOFF_ISO = "2027-12-31T00:00:00Z";
 
 /** How many failure notifications to trigger, in total, per detection. */
-const MAX_ALERTS = 10;
+const MAX_ALERTS = 3;
 
 /**
  * Cineplex internal film id for "Dune: Part Three". It is the `filmId` in any
@@ -68,7 +68,7 @@ const FILM_ID = "37998";
  * answers HTTP 200 with [] rather than an error. Verify any new value by
  * opening the request URL that gets printed in the workflow log.
  */
-const LOCATION_ID = "9406";
+const LOCATION_ID = "7402";
 
 /**
  * Experience filter passed to the API. THIS VALUE IS CASE-SENSITIVE.
@@ -95,7 +95,7 @@ const LOCATION_ID = "9406";
  * If you change this, confirm the value still returns dates by opening the URL
  * printed in the workflow log.
  */
-const EXPERIENCES = "imax-70mm";
+const EXPERIENCES = "IMAX";
 
 /**
  * Used only to build the "buy tickets" links and the wording of the alert.
