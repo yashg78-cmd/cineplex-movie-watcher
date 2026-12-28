@@ -44,7 +44,7 @@ import { randomUUID } from "node:crypto";
  * ("2027-01-13T00:00:00Z") and delete .alert-state.json - the date Cineplex
  * already offers then qualifies, and the whole sequence runs end to end.
  */
-const CUTOFF_ISO = "2027-12-30T00:00:00Z";
+const CUTOFF_ISO = "2026-12-30T00:00:00Z";
 
 /** How many failure notifications to trigger, in total, per detection. */
 const MAX_ALERTS = 3;
@@ -95,7 +95,7 @@ const LOCATION_ID = "7402";
  * If you change this, confirm the value still returns dates by opening the URL
  * printed in the workflow log.
  */
-const EXPERIENCES = "IMAX";
+const EXPERIENCES = "imax";
 
 /**
  * Used only to build the "buy tickets" links and the wording of the alert.
