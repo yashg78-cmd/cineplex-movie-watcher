@@ -44,7 +44,7 @@ import { randomUUID } from "node:crypto";
  * ("2027-01-13T00:00:00Z") and delete .alert-state.json - the date Cineplex
  * already offers then qualifies, and the whole sequence runs end to end.
  */
-const CUTOFF_ISO = "2026-12-30T00:00:00Z";
+const CUTOFF_ISO = "2026-12-31T00:00:00Z";
 
 /** How many failure notifications to trigger, in total, per detection. */
 const MAX_ALERTS = 3;
@@ -107,7 +107,7 @@ const EXPERIENCES = "imax";
  */
 const FILM_SLUG = "dune-part-three";
 const FILM_TITLE = "Dune: Part Three";
-const THEATRE_NAME = "Cinéma Banque Scotia Montréal";
+const THEATRE_NAME = "Scotiabank Theatre";
 
 /* ===========================================================================
  * Internal constants - you should not normally need to touch these.
