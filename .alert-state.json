@@ -1,0 +1,17 @@
+{
+  "detectedAt": "2026-12-28T18:54:56.661Z",
+  "lastAlertAt": "2026-12-28T18:54:56.661Z",
+  "alertsSent": 1,
+  "maximumAlerts": 3,
+  "dates": [
+    "2026-12-31T00:00:00"
+  ],
+  "bookingUrls": [
+    "https://www.cineplex.com/movie/dune-part-three?locationId=7402&date=12%2F31%2F2026"
+  ],
+  "cutoff": "2026-12-30T00:00:00Z",
+  "filmId": "37998",
+  "locationId": "7402",
+  "experiences": "imax",
+  "note": "Delete this file from the repository to reset the watcher and allow a new sequence of alerts."
+}
